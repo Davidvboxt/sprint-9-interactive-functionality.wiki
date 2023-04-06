@@ -37,4 +37,6 @@ Testen deden we in dit project doormiddel van verschillende manieren.
 
 Een manier daarvan is het testen van mijn website doormiddel van oude divices te gebruiken. Hiervoor heb ik een oude telefoon gebruikt. Tot verbazing had deze telefoon dezelfde uitkomsten als wanneer ik mijn website test op mijn laptop.
 
+![28693cb0-2d54-49d3-b60b-869d16c4accd](https://user-images.githubusercontent.com/112856021/230345381-d75a8001-0edf-4ebc-a2d4-7d1e4b8cf42e.jpg)
+
 Ook heb ik mijn website getest door meerdere browsers te gebruiken. Wat ik hierbij merkte is dat mijn website op Firefox een andere achtergrond kleur had. 
