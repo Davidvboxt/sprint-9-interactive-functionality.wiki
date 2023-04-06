@@ -40,3 +40,8 @@ Een manier daarvan is het testen van mijn website doormiddel van oude divices te
 ![28693cb0-2d54-49d3-b60b-869d16c4accd](https://user-images.githubusercontent.com/112856021/230345381-d75a8001-0edf-4ebc-a2d4-7d1e4b8cf42e.jpg)
 
 Ook heb ik mijn website getest door meerdere browsers te gebruiken. Wat ik hierbij merkte is dat mijn website op Firefox een andere achtergrond kleur had. 
+
+C: Je kan ontwerpkeuzes, eigen ideeën en producten begrijpelijk overbrengen aan belanghebbenden
+Wat ze met deze criteria in mijn eigen woorden betekent is dat je doormiddel van deze criteria een beter beeld kan geven wat je bedoelingen en plannen zijn.
+
+Tijdens de sprint design review hebben we ook onze project gepresenteerd aan onze opdrachtgever. Hierin verwoorde ik ook duidelijk mijn ontwerpkeuzes, eigen ideeën en producten. Hierop reageerde mijn opdrachtgever met vragen en tips & tops. Hij vroeg soms waarom ik voor een idee heb gekozen, om hem een nog een beter beeld te geven legde ik uit waarom ik voor de ideeën koos en wat ik ermee wil bereiken.
