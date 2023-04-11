@@ -48,7 +48,7 @@ Deze criteria betekend in mijn eigen woorden dat je doormiddel van deze criteria
 Tijdens de sprint design review hebben we ook onze project gepresenteerd aan onze opdrachtgever. Hierin verwoorde ik ook duidelijk mijn ontwerpkeuzes, eigen ideeën en producten. Hierop reageerde mijn opdrachtgever met vragen en tips & tops. Hij vroeg soms waarom ik voor een idee heb gekozen, om hem een nog een beter beeld te geven legde ik uit waarom ik voor de ideeën koos en wat ik ermee wil bereiken.
 
 ## Sitemap & Control flow
-Ik heb hier een control flow gemaakt om duidelijkheid te creëren hoe de pagina's lopen.
+Ik heb hier een control flow gemaakt om het duidelijk te maken hoe de pagina's lopen.
 
 ![foto-2](https://user-images.githubusercontent.com/112856021/231258419-765f6b4c-096e-4ede-9f46-de4f807f084b.jpg)
 
